@@ -1,0 +1,27 @@
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 900;
+}
+.web {
+  color: red;
+}
+.Institute {
+  position: relative;
+}
+.Institute::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  border-left: 7px solid blue;
+  animation: effect 5s 1s infinite steps(9);
+}
+@keyframes effect {
+  0% {
+    left: 0%;
+  }
+  100% {
+    left: 100%;
+  }
+}
